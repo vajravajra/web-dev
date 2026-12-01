@@ -1,0 +1,34 @@
+[1mdiff --git a/style.html b/style.html[m
+[1mindex 1aa19f9..75433d3 100644[m
+[1m--- a/style.html[m
+[1m+++ b/style.html[m
+[36m@@ -4,13 +4,27 @@[m
+     <style>[m
+         #p1, #p2 { color: red; font-size: 20px; }[m
+         #p3, #p4, #p5 { color: rgb(0, 255, 149); font-size: 16px; }[m
+[32m+[m[32m        .para { font-weight: bold; font-style: italic; }[m
+[32m+[m[32m        .fancy { text-decoration: underline; text-transform: uppercase; }[m
+[32m+[m[32m        .card { border: 1px solid black; padding: 10px; margin: 10px; text-align: center; }[m
+[32m+[m[32m        .card-content { background-color: rgb(28, 58, 158); padding: 10px; }[m
+     </style>[m
+ </head>[m
+ <body> [m
+     <p id="p1"> hehe </p>[m
+[31m-    <p id="p2"> hehe </p>[m
+[32m+[m[32m    <p id="p2" class="para fancy"> hehe </p>[m
+     <p id="p3"> hehe </p>  [m
+[31m-    <p id="p4"> hehe </p>[m
+[32m+[m[32m    <p id="p4" class="para"> hehe </p>[m
+     <p id="p5"> hehe </p>[m
+[32m+[m[32m    <div class="card">[m[41m [m
+[32m+[m[32m        <div class="card-content">[m[41m [m
+[32m+[m[32m            <p class="para"> hehe </p>[m[41m [m
+[32m+[m[32m        </div>[m[41m [m
+[32m+[m[32m    </div>[m
+[32m+[m[32m    <div class="card">[m[41m [m
+[32m+[m[32m        <div class="card-content">[m[41m [m
+[32m+[m[32m            <p class="para"> hehe </p>[m[41m [m
+[32m+[m[32m        </div>[m[41m [m
+[32m+[m[32m    </div>[m
+ </body>[m
+ </html>[m

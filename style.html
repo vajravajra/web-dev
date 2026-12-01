@@ -2,15 +2,88 @@
 <head>
     <title>Style Example</title>
     <style>
-        #p1, #p2 { color: red; font-size: 20px; }
-        #p3, #p4, #p5 { color: rgb(0, 255, 149); font-size: 16px; }
+        #p1, #p2
+        {
+            color: red;
+            font-size: 20px;
+        }
+        #p3, #p4, #p5
+        {
+            color: rgb(0, 255, 149);
+            font-size: 16px;
+        }
+        .para
+        {
+            font-weight: bold;
+            font-style: italic;
+        }
+        .fancy
+        {
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+        .card
+        {
+            border: 1px solid black;
+            text-align: center;
+        }
+        .card-content
+        {
+            background-color: rgb(28, 58, 158);
+            padding: 10px;
+        }
+        .card2
+        {
+            border: 1px solid rgb(189, 21, 21);
+            text-align: center;
+        }
+        .card-content2
+        {
+            background-color: rgb(77, 88, 14);
+            padding: 45px;
+        }
+        .card1 .card-name 
+        {
+            color: blue;
+        }
+        .card2 .card-name 
+        {
+            color: pink;
+        }
+        :root
+        {
+            --main: rgb(67, 38, 196);
+            --secondary: rgb(8, 73, 8);
+        }
+        body
+        {
+            background-color: var(--main);
+            color: var(--secondary);
+        }
+        
     </style>
 </head>
 <body> 
     <p id="p1"> hehe </p>
-    <p id="p2"> hehe </p>
+    <p id="p2" class="para fancy"> hehe </p>
     <p id="p3"> hehe </p>  
-    <p id="p4"> hehe </p>
+    <p id="p4" class="para"> hehe </p>
     <p id="p5"> hehe </p>
+    <div class="card"> 
+        <div class="card-content"> 
+            <h2 class="card-name">CARDDDDD</h2>
+            <p class="para"> hehe </p> 
+        </div> 
+    </div>
+    <div class="card2"> 
+        <div class="card-content2"> 
+            <h2 class="card-name"> ANOTHER CARDD</h2>
+            <p class="para"> hehe </p> 
+        </div> 
+    </div>
+
+
+
+
 </body>
 </html>
