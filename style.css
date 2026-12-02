@@ -1,0 +1,38 @@
+h1, h2
+ {
+            font-family: 'Comic Sans MS', sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        h5
+        {
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+        }
+        
+        :root
+        {
+            --main: rgb(0, 0, 2);
+            --secondary: rgb(61, 73, 8);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body
+        {
+            background-color: var(--main);
+            color: var(--secondary);
+        }
+        ol
+        {
+            list-style-type: decimal;
+        }
+        ol li::first-letter
+        {
+            list-style-type: upper-roman;
+            color: rgb(177, 80, 80);
+        }
