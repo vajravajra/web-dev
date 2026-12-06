@@ -14,11 +14,11 @@ h1, h2
         
         :root
         {
-            --main: rgb(0, 0, 2);
-            --secondary: rgb(61, 73, 8);
+            --main: rgb(29, 29, 90);
+            --secondary: rgb(9, 255, 255);
         }
         *{
-            margin: 0;
+            margin: 10;
             padding: 0;
             box-sizing: border-box;
         }
@@ -36,3 +36,31 @@ h1, h2
             list-style-type: upper-roman;
             color: rgb(177, 80, 80);
         }
+
+        table, th, td, tr
+        {
+            border: 1px solid;
+            border-color: rgb(163, 57, 57);
+            border-collapse: collapse;
+            text-align: center;
+            padding: 1rem;
+        }
+        th {
+            background-color: var(--secondary);
+            color: var(--main);
+            padding: 1rem;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
