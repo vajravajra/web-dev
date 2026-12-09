@@ -51,7 +51,10 @@ h1, h2
             padding: 1rem;
         }
 
-
+        svg
+        {
+            fill: rgb(9, 255, 255);
+        }
 
 
 
