@@ -72,8 +72,6 @@ svg
     fill: rgb(9, 255, 255);
 }
 
-/* Flexbox section */
-
 .Second
 {
     color: rgb(9, 255, 255);
@@ -102,7 +100,47 @@ svg
     border-radius: 10px;
 }
 
-/* Social media section */
+.wrapper2
+{
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.box
+{
+    display: flex;
+    justify-content: center;
+    border-radius: 25%;
+    align-items: center;
+    border: 3px solid rgb(9, 255, 255);
+    width: 150px;
+    height: 150px;   
+    
+}
+.wrapper3
+{
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.box2
+{
+    display: flex;
+    justify-content: center;
+    border-radius: 25%;
+    align-items: center;
+    border: 3px solid rgb(9, 255, 255);
+    width: 150px;
+    height: 150px;
+    flex-shrink: 5; 
+    
+}
 
 .social-media
 {
@@ -124,8 +162,6 @@ svg
     transform: scale(1.5);
 }
 
-/* Navigation bar section */
-
 .navbar
 {
     display: flex;
@@ -146,18 +182,6 @@ svg
     color: var(--main);
     font: bold 22px 'Trebuchet MS', sans-serif;
     text-decoration: none;
-}
-
-.logo-icon
-{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 45px;
-    height: 45px;
-    border-radius: 50%;
-    background-color: var(--main);
-    color: var(--secondary);
 }
 
 .nav-menu
